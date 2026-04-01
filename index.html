@@ -124,7 +124,9 @@
     position: relative; z-index: 1;
     max-width: calc(100% - var(--sidebar));
   }
-
+h2 {
+  text-align: center;
+}
   .page { display: none; }
   .page.active { display: block; }
 
@@ -1425,6 +1427,18 @@
   .reforma-cta-contacts a { color: var(--blue); font-family: 'JetBrains Mono', monospace; font-size: 0.79rem; font-weight: 600; text-decoration: none; }
   .reforma-cta-contacts a:hover { text-decoration: underline; }
 
+  .video-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.video-container video {
+  max-width: 900px;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
 
 </style>
 </head>
@@ -1433,7 +1447,7 @@
 <!-- ========== SIDEBAR ========== -->
 <aside class="sidebar">
   <div class="sidebar-logo">
-    <img src="RPN Retangular.png" alt="RPN Brasil" style="width:100%;max-width:160px;display:block;margin-bottom:6px;">
+    <img src="images/RPN Retangular.png" alt="RPN Brasil" style="width:100%;max-width:160px;display:block;margin-bottom:6px;">
     <p style="font-size:0.7rem;color:var(--muted);font-family:'JetBrains Mono',monospace;margin-top:2px;"><strong>Treinamento · Eixos Cardan</strong></p>
   </div>
 
@@ -1477,22 +1491,22 @@
     <div style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:0.6rem;">Parceiros</div>
     <div style="display:flex;flex-direction:column;gap:6px;width:100%;">
       <div style="background:#fff;border-radius:7px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #ddd;padding:4px 8px;">
-        <img src="GWB.png" alt="Spicer" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
+        <img src="images/GWB.png" alt="Spicer" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
       </div>
       <div style="background:#fff;border-radius:7px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #ddd;padding:4px 8px;">
-        <img src="Spicer.png" alt="Spicer" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
+        <img src="images/Spicer.png" alt="Spicer" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
       </div>
       <div style="background:#fff;border-radius:7px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #ddd;padding:4px 8px;">
-        <img src="Eaton.jpg" alt="Eaton Airflex" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
+        <img src="images/Eaton.jpg" alt="Eaton Airflex" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
       </div>
       <div style="background:#fff;border-radius:7px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #ddd;padding:4px 8px;">
-        <img src="Rexnord Retangular.png" alt="Regal Rexnord" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
+        <img src="images/Rexnord Retangular.png" alt="Regal Rexnord" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
       </div>
       <div style="background:#fff;border-radius:7px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #ddd;padding:4px 8px;">
-        <img src="Bauer.png" alt="Bauer Gear Motor" style="max-height:30px;max-width:100%;object-fit:contain;display:block;">
+        <img src="images/Bauer.png" alt="Bauer Gear Motor" style="max-height:30px;max-width:100%;object-fit:contain;display:block;">
       </div>
       <div style="background:#fff;border-radius:7px;height:32px;display:flex;align-items:center;justify-content:center;border:1px solid #ddd;padding:4px 8px;">
-        <img src="SOLID.png" alt="SOLID Cardans" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
+        <img src="images/SOLID.png" alt="SOLID Cardans" style="max-height:20px;max-width:100%;object-fit:contain;display:block;">
       </div>
     </div>
   </div>
@@ -1512,7 +1526,7 @@
     <div class="rpn-hero">
       <div class="rpn-hero-top">
         <div class="rpn-logo-badge" style="background:#1a56c4;border-radius:14px;padding:1rem 1.4rem;flex-shrink:0;border:2px solid #1a56c4;">
-          <img src="RPN_Retangular.png" alt="RPN Brasil" style="width:130px;display:block;">
+          <img src="images/RPN_Retangular.png" alt="RPN Brasil" style="width:130px;display:block;">
         </div>
         <div class="rpn-hero-text">
           <h2>Referência nacional em<br><span>transmissão de torque</span></h2>
@@ -1548,37 +1562,37 @@
 <div class="rpn-brands-grid">
   <div class="rpn-brand-chip">
    
-      <img src="GWB.png" alt="GWB">
+      <img src="images/GWB.png" alt="GWB">
    
   </div>
 
   <div class="rpn-brand-chip">
     
-      <img src="Spicer.png" alt="Spicer">
+      <img src="images/Spicer.png" alt="Spicer">
   
   </div>
 
   <div class="rpn-brand-chip">
    
-      <img src="SOLID.png" alt="SOLID Cardans">
+      <img src="images/SOLID.png" alt="SOLID Cardans">
     
   </div>
 
   <div class="rpn-brand-chip">
    
-      <img src="Eaton.jpg" alt="Eaton Airflex">
+      <img src="images/Eaton.jpg" alt="Eaton Airflex">
    
   </div>
 
   <div class="rpn-brand-chip">
     
-      <img src="Regal.png" alt="Regal Rexnord">
+      <img src="images/Regal.png" alt="Regal Rexnord">
    
   </div>
 
   <div class="rpn-brand-chip">
     
-      <img src="BauerQuadrado.png" alt="Bauer Gear Motor">
+      <img src="images/BauerQuadrado.png" alt="Bauer Gear Motor">
    
   </div>
 </div>
@@ -1665,7 +1679,7 @@
           <!-- Ferramentas de Engenharia -->
           <div style="background:#cce0f5;border-radius:14px;padding:1.5rem 2rem;border:1px solid #6ba8dc;margin-bottom:2rem;">
             <div style="font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;color:#0d2f6e;margin-bottom:1.2rem;text-align:center;">Ferramentas de <span style="color:#1a56c4;">Engenharia Aplicadas.</span></div>
-            <img src="eng_ferramentas2.png" alt="Ferramentas de Engenharia Aplicadas" style="width:100%;max-width:480px;display:block;margin:0 auto;border-radius:10px;object-fit:contain;">
+            <img src="images/eng_ferramentas2.png" alt="Ferramentas de Engenharia Aplicadas" style="width:100%;max-width:480px;display:block;margin:0 auto;border-radius:10px;object-fit:contain;">
           </div>
 
           <!-- Engenharia Reversa - Seção completa -->
@@ -1681,19 +1695,19 @@
             <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-bottom:1.2rem;">
 
               <div style="background:#ffffff;border-radius:12px;padding:1.2rem;border:1px solid #aac8e8;display:flex;flex-direction:column;align-items:center;text-align:center;">
-                <img src="eng_nuvem2.png" alt="Nuvem de Pontos" style="width:100%;max-height:140px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
+                <img src="images/eng_nuvem2.png" alt="Nuvem de Pontos" style="width:100%;max-height:140px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
                 <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#0d2f6e;margin-bottom:0.4rem;">① Nuvem de Pontos</div>
                 <div style="font-size:0.78rem;color:#2a4f82;line-height:1.5;">Escaneamento 3D da peça original com software <strong>Recreate</strong>. Captura a geometria real com precisão milimétrica para base do projeto reverso.</div>
               </div>
 
               <div style="background:#ffffff;border-radius:12px;padding:1.2rem;border:1px solid #aac8e8;display:flex;flex-direction:column;align-items:center;text-align:center;">
-                <img src="eng_modelo3d.png" alt="Modelo 3D reconstruído" style="width:100%;max-height:140px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
+                <img src="images/eng_modelo3d.png" alt="Modelo 3D reconstruído" style="width:100%;max-height:140px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
                 <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#0d2f6e;margin-bottom:0.4rem;">② Modelo 3D Reconstruído</div>
                 <div style="font-size:0.78rem;color:#2a4f82;line-height:1.5;">Geração do sólido paramétrico a partir da nuvem de pontos. Superfícies tratadas e geometria validada para fabricação com tolerâncias de projeto.</div>
               </div>
 
               <div style="background:#ffffff;border-radius:12px;padding:1.2rem;border:1px solid #aac8e8;display:flex;flex-direction:column;align-items:center;text-align:center;">
-                <img src="eng_cad.png" alt="CAD Final para Fabricação" style="width:100%;max-height:140px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
+                <img src="images/eng_cad.png" alt="CAD Final para Fabricação" style="width:100%;max-height:140px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
                 <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#0d2f6e;margin-bottom:0.4rem;">③ CAD Final para Fabricação</div>
                 <div style="font-size:0.78rem;color:#2a4f82;line-height:1.5;">Modelo definitivo no <strong>Autodesk Inventor</strong> com cotas, tolerâncias e especificações de material. Pronto para usinagem CNC e fabricação.</div>
               </div>
@@ -1704,7 +1718,7 @@
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;">
 
               <div style="background:#ffffff;border-radius:12px;padding:1.2rem;border:1px solid #aac8e8;display:flex;flex-direction:column;align-items:center;text-align:center;">
-                <img src="eng_malhas.png" alt="Criação de malhas Autodesk Nastran" style="width:100%;max-height:160px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
+                <img src="images/eng_malhas.png" alt="Criação de malhas Autodesk Nastran" style="width:100%;max-height:160px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
                 <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#0d2f6e;margin-bottom:0.4rem;">④ Criação de Malhas — Autodesk Nastran</div>
                 <div style="font-size:0.78rem;color:#2a4f82;line-height:1.5;text-align:left;">
                   <p style="margin-bottom:0.5rem;">O modelo 3D do cardan é importado no <strong>Autodesk Nastran In-CAD</strong>, onde é subdividido em milhares de pequenos elementos geométricos — a chamada <strong>malha de elementos finitos (FEA — Finite Element Analysis)</strong>.</p>
@@ -1714,7 +1728,7 @@
               </div>
 
               <div style="background:#ffffff;border-radius:12px;padding:1.2rem;border:1px solid #aac8e8;display:flex;flex-direction:column;align-items:center;text-align:center;">
-                <img src="eng_resultado.png" alt="Resultado Autodesk Nastran" style="width:100%;max-height:160px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
+                <img src="images/eng_resultado.png" alt="Resultado Autodesk Nastran" style="width:100%;max-height:160px;border-radius:8px;object-fit:contain;margin-bottom:0.8rem;">
                 <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#0d2f6e;margin-bottom:0.4rem;">⑤ Resultado — Solid Von Mises Stress</div>
                 <div style="font-size:0.78rem;color:#2a4f82;line-height:1.5;text-align:left;">
                   <p style="margin-bottom:0.5rem;">O resultado do Nastran é apresentado como um <strong>mapa de cores (Von Mises Stress)</strong>, onde cada cor indica o nível de tensão mecânica em MPa em cada região da peça:</p>
@@ -1747,7 +1761,7 @@
         </div>
 
         <div class="reforma-img-block">
-          <img class="reforma-img-main" src="CardansReforma.png" alt="Antes e depois da reforma de cardan — Solid Cardans RPN Brasil">
+          <img class="reforma-img-main" src="images/CardansReforma.png" alt="Antes e depois da reforma de cardan — Solid Cardans RPN Brasil">
           <div class="reforma-img-caption">antes → projeto técnico → após reforma · solid cardans</div>
         </div>
 
@@ -1760,14 +1774,14 @@
           <div class="reforma-sec-title">Estrutura e Processo</div>
           <div class="reforma-gallery">
             <div class="reforma-gallery-card">
-              <img src="usinagem_cnc.png" alt="Usinagem CNC — Solid Cardans">
+              <img src="images/usinagem_cnc.png" alt="Usinagem CNC — Solid Cardans">
               <div class="reforma-gallery-caption">
                 <strong>⚙️ Usinagem de Precisão</strong>
                 <span>Tornos CNC e balanceadoras de última geração garantem precisão dimensional e repetibilidade em cada fornecimento.</span>
               </div>
             </div>
             <div class="reforma-gallery-card">
-              <img src="inspecao_tecnica.png" alt="Inspeção técnica — Solid Cardans">
+              <img src="images/inspecao_tecnica.png" alt="Inspeção técnica — Solid Cardans">
               <div class="reforma-gallery-caption">
                 <strong>🔬 Inspeção Técnica</strong>
                 <span>Análise criteriosa de cruzetas, mancais e selos com rastreabilidade total: zero tolerância a falhas em componentes críticos.</span>
@@ -1862,10 +1876,10 @@
             <!-- Grid fotos ROMI: 2 colunas -->
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.4rem;">
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_1.jpg" alt="Usinagem CNC ROMI D1250 – garfo de cardan" style="width:100%;height:220px;object-fit:cover;display:block;">
+                <img src="images/fabril_1.jpg" alt="Usinagem CNC ROMI D1250 – garfo de cardan" style="width:100%;height:220px;object-fit:cover;display:block;">
               </div>
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_2.jpg" alt="Copas usinadas no centro de usinagem ROMI D1250" style="width:100%;height:220px;object-fit:cover;display:block;">
+                <img src="images/fabril_2.jpg" alt="Copas usinadas no centro de usinagem ROMI D1250" style="width:100%;height:220px;object-fit:cover;display:block;">
               </div>
             </div>
 
@@ -1892,13 +1906,13 @@
             <!-- Grid fotos DOOSAN: 3 colunas -->
             <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-bottom:1.4rem;">
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_3.jpg" alt="Cruzeta usinada no DOOSAN PUMA 3100LY" style="width:100%;height:200px;object-fit:cover;display:block;">
+                <img src="images/fabril_3.jpg" alt="Cruzeta usinada no DOOSAN PUMA 3100LY" style="width:100%;height:200px;object-fit:cover;display:block;">
               </div>
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_8.jpg" alt="Movimentação de peça no torno PUMA 3100LY" style="width:100%;height:200px;object-fit:cover;display:block;">
+                <img src="images/fabril_8.jpg" alt="Movimentação de peça no torno PUMA 3100LY" style="width:100%;height:200px;object-fit:cover;display:block;">
               </div>
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_7.jpg" alt="Garfo de cardan em inspeção no PUMA 3100LY" style="width:100%;height:200px;object-fit:cover;display:block;">
+                <img src="images/fabril_7.jpg" alt="Garfo de cardan em inspeção no PUMA 3100LY" style="width:100%;height:200px;object-fit:cover;display:block;">
               </div>
             </div>
 
@@ -1925,13 +1939,13 @@
             <!-- Grid fotos Hexagon: 3 colunas -->
             <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.4rem;">
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_5.jpg" alt="Braço Hexagon apontado para garfo de cardan" style="width:100%;height:160px;object-fit:cover;display:block;">
+                <img src="images/fabril_5.jpg" alt="Braço Hexagon apontado para garfo de cardan" style="width:100%;height:160px;object-fit:cover;display:block;">
               </div>
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_10.jpg" alt="Escaneamento 3D com braço Hexagon" style="width:100%;height:160px;object-fit:cover;display:block;">
+                <img src="images/fabril_10.jpg" alt="Escaneamento 3D com braço Hexagon" style="width:100%;height:160px;object-fit:cover;display:block;">
               </div>
               <div style="border-radius:10px;overflow:hidden;border:1px solid #aac8e8;">
-                <img src="fabril_9.jpg" alt="Inspeção dimensional com braço Hexagon no chão de fábrica" style="width:100%;height:160px;object-fit:cover;display:block;">
+                <img src="images/fabril_9.jpg" alt="Inspeção dimensional com braço Hexagon no chão de fábrica" style="width:100%;height:160px;object-fit:cover;display:block;">
               </div>
             </div>
 
@@ -1978,10 +1992,10 @@
           <!-- Fotos ilustrativas -->
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2rem;">
             <div style="border-radius:12px;overflow:hidden;border:1px solid #aac8e8;">
-              <img src="estoque_galpao.png" alt="Estoque estratégico de componentes industriais RPN Brasil" style="width:100%;height:240px;object-fit:cover;display:block;">
+              <img src="images/estoque_galpao.png" alt="Estoque estratégico de componentes industriais RPN Brasil" style="width:100%;height:240px;object-fit:cover;display:block;">
             </div>
             <div style="border-radius:12px;overflow:hidden;border:1px solid #aac8e8;">
-              <img src="estoque_equipe.png" alt="Equipe de atendimento do estoque RPN Brasil" style="width:100%;height:240px;object-fit:cover;display:block;">
+              <img src="images/estoque_equipe.png" alt="Equipe de atendimento do estoque RPN Brasil" style="width:100%;height:240px;object-fit:cover;display:block;">
             </div>
           </div>
 
@@ -2216,7 +2230,7 @@
         <div class="models-grid">
           <div class="model-card">
             <div class="model-code">0.01</div>
-            <img src="0_01.png" alt="Modelo 0.01" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/0_01.png" alt="Modelo 0.01" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-comp">Com compensação</span><span class="mtag mtag-tube">Tubular</span></div>
             <h3>Projeto Tubular com Compensação</h3>
             <p>Projeto mais versátil. O tubo deslizante interno absorve variações de comprimento durante a operação. Ideal para aplicações com distâncias variáveis entre eixos.</p>
@@ -2228,7 +2242,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">0.03</div>
-            <img src="0_03.png" alt="Modelo 0.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/0_03.png" alt="Modelo 0.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-sem">Sem compensação</span><span class="mtag mtag-tube">Tubular</span></div>
             <h3>Projeto Tubular sem Compensação</h3>
             <p>Versão simplificada sem conjunto deslizante. Utilizado quando a distância entre eixos é fixa e não há variação de comprimento durante a operação.</p>
@@ -2240,7 +2254,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">9.01 / 9.02 / 9.03</div>
-            <img src="9_01.png" alt="Modelo 9.01 / 9.02 / 9.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/9_01.png" alt="Modelo 9.01 / 9.02 / 9.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-comp">Com compensação</span><span class="mtag mtag-curto">Curto</span></div>
             <h3>Projeto Curto com Compensação</h3>
             <p>Design compacto com conjunto deslizante de comprimento reduzido. Mantém a compensação de comprimento em espaços confinados sem perda de funcionalidade. Variantes 9.01, 9.02 e 9.03 diferem em tipo de flange e conexão.</p>
@@ -2252,7 +2266,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">9.04</div>
-            <img src="9_04.png" alt="Modelo 9.04" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/9_04.png" alt="Modelo 9.04" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-sem">Sem compensação</span><span class="mtag mtag-curto">Flange duplo</span></div>
             <h3>Projeto com Flange Duplo</h3>
             <p>Eixo cardan sem compensação de comprimento em projeto com eixo de flange duplo. Especialmente indicado para montagens onde o alinhamento axial preciso é garantido por outras fixações.</p>
@@ -2268,7 +2282,7 @@
         <div class="models-grid">
           <div class="model-card">
             <div class="model-code">0.02</div>
-            <img src="0_02.png" alt="Modelo 0.02" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/0_02.png" alt="Modelo 0.02" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-esp">Grande compensação</span><span class="mtag mtag-tube">Tubular</span></div>
             <h3>Grande Compensação Tubular</h3>
             <p>Tubo deslizante extra longo para variações significativas de comprimento. Utilizado quando o eixo precisa variar extensivamente sua extensão ao longo do ciclo de trabalho.</p>
@@ -2280,7 +2294,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">9.06</div>
-            <img src="9_06.png" alt="Modelo 9.06" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/9_06.png" alt="Modelo 9.06" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-esp">Super curto</span><span class="mtag mtag-comp">Com compensação</span></div>
             <h3>Projeto Super Curto</h3>
             <p>Dimensões minimizadas para locais com restrição extrema de espaço axial. Mantém toda a funcionalidade de compensação de comprimento em formato ultra compacto.</p>
@@ -2301,7 +2315,7 @@
         <div class="models-grid">
           <div class="model-card">
             <div class="model-code">0.01</div>
-            <img src="0_01.png" alt="Modelo 0.01" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/0_01.png" alt="Modelo 0.01" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-comp">Com compensação</span><span class="mtag mtag-tube">Tubular</span></div>
             <h3>Tubular com Compensação de Comprimento</h3>
             <p>Projeto mais versátil. O tubo deslizante interno absorve variações de comprimento durante a operação. Ideal para aplicações com distâncias variáveis entre eixos.</p>
@@ -2309,7 +2323,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">0.03</div>
-            <img src="0_03.png" alt="Modelo 0.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/0_03.png" alt="Modelo 0.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-sem">Sem compensação</span><span class="mtag mtag-tube">Tubular</span></div>
             <h3>Tubular sem Compensação</h3>
             <p>Comprimento fixo, sem conjunto deslizante. Solução robusta para aplicações de comprimento constante.</p>
@@ -2317,7 +2331,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">9.01 / 9.02 / 9.03</div>
-            <img src="9_01.png" alt="Modelo 9.01 / 9.02 / 9.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/9_01.png" alt="Modelo 9.01 / 9.02 / 9.03" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-comp">Com compensação</span><span class="mtag mtag-curto">Curto</span></div>
             <h3>Curto com Compensação</h3>
             <p>Design compacto para espaços confinados. Mesma funcionalidade do 0.01 em formato reduzido.</p>
@@ -2325,7 +2339,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">9.04</div>
-            <img src="9_04.png" alt="Modelo 9.04" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/9_04.png" alt="Modelo 9.04" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-sem">Sem compensação</span><span class="mtag mtag-curto">Flange duplo</span></div>
             <h3>Flange Duplo sem Compensação</h3>
             <p>Eixo de flange duplo, sem variação de comprimento. Alta rigidez para montagens de precisão.</p>
@@ -2342,7 +2356,7 @@
         <div class="models-grid">
           <div class="model-card">
             <div class="model-code">0.02</div>
-            <img src="0_02.png" alt="Modelo 0.02" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/0_02.png" alt="Modelo 0.02" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-esp">Grande compensação</span><span class="mtag mtag-tube">Tubular</span></div>
             <h3>Grande Compensação Tubular</h3>
             <p>Tubo deslizante extra longo, com curso de compensação que pode ultrapassar 1 metro. Essencial em laminadores reversíveis e sistemas de içamento onde a distância entre eixos varia amplamente.</p>
@@ -2350,7 +2364,7 @@
           </div>
           <div class="model-card">
             <div class="model-code">9.06</div>
-            <img src="9_06.png" alt="Modelo 9.06" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
+            <img src="images/9_06.png" alt="Modelo 9.06" style="width:100%;height:160px;object-fit:contain;background:#d6e8f7;border-radius:8px;margin:0.75rem 0;padding:0.5rem;border:1px solid #93bde0;">
             <div class="model-tags"><span class="mtag mtag-esp">Super curto</span><span class="mtag mtag-comp">Com compensação</span></div>
             <h3>Super Curto com Compensação</h3>
             <p>Dimensões mínimas para restrição extrema de espaço axial. Perfeito para retrofit e modernizações onde o espaço disponível é muito limitado.</p>
@@ -2384,21 +2398,21 @@
     <!-- Diagrama de montagem (visual) -->
     <div class="assembly-bar">
       <span class="assy-label">← Motriz</span>
-      <div class="assy-part"><span class="part-icon"><img src="flanges.png" alt="Flanges" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">01 · Flanges</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/flanges.png" alt="Flanges" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">01 · Flanges</span></div>
       <span class="assy-arrow">›</span>
-      <div class="assy-part"><span class="part-icon"><img src="cruzetas.png" alt="Cruzetas" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">02 · Cruzetas</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/cruzetas.png" alt="Cruzetas" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">02 · Cruzetas</span></div>
       <span class="assy-arrow">›</span>
-      <div class="assy-part"><span class="part-icon"><img src="garfos.png" alt="Garfo" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">03 · Garfo</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/garfos.png" alt="Garfo" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">03 · Garfo</span></div>
       <span class="assy-arrow">›</span>
-      <div class="assy-part"><span class="part-icon"><img src="ponteira.png" alt="Ponteira" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">04 · Ponteira</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/ponteira.png" alt="Ponteira" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">04 · Ponteira</span></div>
       <span class="assy-arrow">›</span>
-      <div class="assy-part"><span class="part-icon"><img src="luva.png" alt="Luva" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">05 · Luva</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/luva.png" alt="Luva" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">05 · Luva</span></div>
       <span class="assy-arrow">›</span>
-      <div class="assy-part"><span class="part-icon"><img src="tubo.png" alt="Tubo" style="width:36px;height:36px;object-fit:cover;border-radius:6px;background:#1a3f7a;"></span><span class="part-name">06 · Tubo</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/tubo.png" alt="Tubo" style="width:36px;height:36px;object-fit:cover;border-radius:6px;background:#1a3f7a;"></span><span class="part-name">06 · Tubo</span></div>
       <span class="assy-arrow">›</span>
-      <div class="assy-part"><span class="part-icon"><img src="capa.png" alt="Capa" style="width:36px;height:36px;object-fit:cover;border-radius:6px;background:#1a3f7a;"></span><span class="part-name">07 · Capa</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/capa.png" alt="Capa" style="width:36px;height:36px;object-fit:cover;border-radius:6px;background:#1a3f7a;"></span><span class="part-name">07 · Capa</span></div>
       <span class="assy-arrow">›</span>
-      <div class="assy-part"><span class="part-icon"><img src="cubo.png" alt="Cubo" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">08 · Cubo</span></div>
+      <div class="assy-part"><span class="part-icon"><img src="images/cubo.png" alt="Cubo" style="width:36px;height:36px;object-fit:cover;border-radius:6px;"></span><span class="part-name">08 · Cubo</span></div>
       <span class="assy-label">Acionado →</span>
     </div>
 
@@ -2408,7 +2422,7 @@
       <!-- 01 Flanges -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">01 — Flanges</span>
-        <img src="flanges.png" alt="Flanges" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/flanges.png" alt="Flanges" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Flanges</div>
         <div class="sum-desc">Interface de conexão entre o eixo cardan e o equipamento. Transmite torque por parafusos. Disponível nos tipos soldada, aparafusada, cônica e integral forjada.</div>
       </div>
@@ -2416,7 +2430,7 @@
       <!-- 02 Cruzetas -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">02 — Cruzetas</span>
-        <img src="cruzetas.png" alt="Cruzetas" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/cruzetas.png" alt="Cruzetas" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Cruzetas</div>
         <div class="sum-desc">Coração do eixo cardan. Peça em forma de cruz com 4 pinos a 90° que articula os garfos em até 15°. Cada pino possui rolamentos de agulha e requer lubrificação periódica com graxa EP.</div>
       </div>
@@ -2424,7 +2438,7 @@
       <!-- 03 Garfo -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">03 — Garfo</span>
-        <img src="garfos.png" alt="Garfo" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/garfos.png" alt="Garfo" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Garfo</div>
         <div class="sum-desc">Peça em forma de U que abraça e acomoda a cruzeta. Dois por eixo, um em cada extremidade. Forjado em aço carbono ou liga de alta resistência. Os garfos devem estar no mesmo plano angular.</div>
       </div>
@@ -2432,7 +2446,7 @@
       <!-- 04 Ponteira -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">04 — Ponteira</span>
-        <img src="ponteira.png" alt="Ponteira" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/ponteira.png" alt="Ponteira" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Ponteira</div>
         <div class="sum-desc">Elemento de extremidade com perfil estriado (spline) macho. Conecta o garfo ao eixo do equipamento transmitindo torque com encaixe preciso. Fabricada em aço tratado termicamente.</div>
       </div>
@@ -2440,7 +2454,7 @@
       <!-- 05 Luva -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">05 — Luva</span>
-        <img src="luva.png" alt="Luva" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/luva.png" alt="Luva" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Luva</div>
         <div class="sum-desc">Componente tubular com perfil estriado interno (spline fêmea) que recebe a ponteira. Permite a variação de comprimento do eixo durante a operação, absorvendo deslocamentos axiais.</div>
       </div>
@@ -2448,7 +2462,7 @@
       <!-- 06 Tubo -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">06 — Tubo</span>
-        <img src="tubo.png" alt="Tubo" style="width:100%;height:220px;object-fit:contain; border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/tubo.png" alt="Tubo" style="width:100%;height:220px;object-fit:contain; border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Tubo</div>
         <div class="sum-desc">Corpo estrutural central do eixo cardan. Une as duas juntas e transmite o torque ao longo do comprimento. Fabricado em aço de alta resistência, dimensionado para suportar cargas torsionais elevadas.</div>
       </div>
@@ -2456,7 +2470,7 @@
       <!-- 07 Capa -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">07 — Capa</span>
-        <img src="capa.png" alt="Capa" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/capa.png" alt="Capa" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Capa</div>
         <div class="sum-desc">Tampa de vedação responsável por reter impurezas no conjunto deslizante, impedindo a entrada de contaminantes que possam comprometer as estrias.</div>
       </div>
@@ -2464,7 +2478,7 @@
       <!-- 08 Cubo -->
       <div class="sum-card" style="border-left:3px solid #1a56c4;">
         <span class="sum-num" style="background:#0d2f6e;color:#eaf1fb;">08 — Cubo</span>
-        <img src="cubo.png" alt="Cubo" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
+        <img src="images/cubo.png" alt="Cubo" style="width:100%;height:220px;object-fit:contain;border-radius:8px;margin:0.8rem 0;padding:0.8rem;">
         <div class="sum-name">Cubo</div>
         <div class="sum-desc">Elemento de conexão central com perfil estriado que acopla o eixo cardan diretamente ao eixo do redutor ou motor. Garante transmissão de torque sem folga e alinhamento preciso do conjunto.</div>
       </div>
@@ -3454,7 +3468,18 @@
     <h3>🚨 Consequência da montagem incorreta</h3>
     <p>Montagem incorreta gera vibração severa, falha de rolamento em poucas horas de operação, danos a equipamentos adjacentes e risco de acidente. Não há atalhos seguros.</p>
   </div>
+
+
+
+  <div class="video-container">
+  <video controls width="50%">
+    <source src="videos/MONTAGEM NO CLIENTE.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo.
+  </video>
+    </div>
   </div>
+
+
 
   <div class="inner-panel" id="mont-tab-processo">
     <div class="page-header">
@@ -3516,7 +3541,7 @@
     </div>
     <div style="margin:1.25rem 0;display:flex;justify-content:center;">
       <div style="width:70%;border-radius:12px;overflow:hidden;border:2px solid #1a56c4;box-shadow:0 0 18px rgba(26,86,196,0.2);">
-        <img src="alinhamento.png" alt="Alinhamento com Laser" style="width:100%;display:block;">
+        <img src="images/alinhamento.png" alt="Alinhamento com Laser" style="width:100%;display:block;">
       </div>
     </div>
     <div class="rule-box">
@@ -3549,7 +3574,7 @@
     </div>
     <div style="margin:1.25rem 0;display:flex;justify-content:center;">
       <div style="width:80%;border-radius:12px;overflow:hidden;border:2px solid #1a56c4;box-shadow:0 0 18px rgba(26,86,196,0.2);">
-        <img src="alinhamento_de_olhais.png" alt="Alinhamento de Olhais" style="width:100%;display:block;">
+        <img src="images/alinhamento_de_olhais.png" alt="Alinhamento de Olhais" style="width:100%;display:block;">
       </div>
     </div>
     <div class="rule-box red">
@@ -3570,13 +3595,13 @@
     <!-- Imagem ilustrativa de batimento -->
     <div style="margin-bottom:1.5rem;display:flex;justify-content:center;">
       <div style="border-radius:12px;overflow:hidden;border:2px solid #1a56c4;box-shadow:0 0 20px rgba(26,86,196,0.2);width:50%;">
-        <img src="batimento.png" alt="Batimento Axial e Radial" style="width:100%;display:block;">
+        <img src="images/batimento.png" alt="Batimento Axial e Radial" style="width:100%;display:block;">
       </div>
     </div>
 
     <div class="spec-box">
       <h4>Limite de Batimento — Padrão RPN</h4>
-      <div class="spec-row"><span class="slabel">Batimento máximo admissível</span><span class="sval red">≤ 0,10 mm</span></div>
+      <div class="spec-row"><span class="slabel">Batimento máximo admissível</span><span class="sval red">≤ 0,05 mm</span></div>
       <div class="spec-row"><span class="slabel">Ferramenta de medição</span><span class="sval">Relógio comparador</span></div>
       <div class="spec-row"><span class="slabel">Ponto de medição</span><span class="sval">No tubo (meio do vão)</span></div>
     </div>
@@ -3627,7 +3652,7 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center;">
         <div>
           <div style="position:relative;">
-            <img src="montagem_Z.png" alt="Arranjo Z" style="width:100%;border-radius:10px;border:2px solid #1a56c4;box-shadow:0 0 18px rgba(26,86,196,0.25);">
+            <img src="images/montagem_Z.png" alt="Arranjo Z" style="width:100%;border-radius:10px;border:2px solid #1a56c4;box-shadow:0 0 18px rgba(26,86,196,0.25);">
             <div style="position:absolute;bottom:8px;left:8px;background:#1a56c4;color:#ffffff;font-size:0.75rem;font-weight:700;padding:3px 10px;border-radius:6px;letter-spacing:0.05em;">Z-arrangement</div>
           </div>
         </div>
@@ -3658,7 +3683,7 @@
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center;">
         <div>
           <div style="position:relative;">
-            <img src="montagem_W.png" alt="Arranjo W" style="width:100%;border-radius:10px;border:2px solid #1a56c4;box-shadow:0 0 18px rgba(26,86,196,0.25);">
+            <img src="images/montagem_W.png" alt="Arranjo W" style="width:100%;border-radius:10px;border:2px solid #1a56c4;box-shadow:0 0 18px rgba(26,86,196,0.25);">
             <div style="position:absolute;bottom:8px;left:8px;background:#1a56c4;color:#ffffff;;font-size:0.75rem;font-weight:700;padding:3px 10px;border-radius:6px;letter-spacing:0.05em;">W-arrangement</div>
           </div>
         </div>
@@ -3886,7 +3911,15 @@
     <h3>✅ Confirmação de purga</h3>
     <p>A saída visível de graxa pelos vedadores é a única confirmação confiável de que a graxa nova atingiu os rolamentos. Sem purga visível, a lubrificação não foi concluída.</p>
   </div>
+
+  <div class="video-container">
+  <video controls width="100%">
+    <source src="videos/LUBRUFICAÇÃO.mp4" type="video/mp4">
+  </video>
+</div>
   </div>
+
+  
 
   <div class="inner-panel" id="lub-tab-falhas">
     <div class="page-header">
@@ -3929,6 +3962,13 @@
     <div class="spec-row"><span class="slabel">Condição normal (industrial padrão)</span><span class="sval amber">Mensal</span></div>
     <div class="spec-row"><span class="slabel">Condição leve (protegido, limpo)</span><span class="sval green">A cada 3 meses</span></div>
     <div class="spec-row"><span class="slabel">Cardan armazenado (sem operação)</span><span class="sval blue">A cada 6 meses</span></div>
+   
+    <div class="video-container">
+      <video controls width="100%">
+        <source src="videos/ESTOQUE.mp4" type="video/mp4">
+      </video>
+</div>
+    
   </div>
 
   <div class="rule-box">
@@ -4247,7 +4287,7 @@
           <div class="step-num green">02</div>
           <div class="step-content">
             <strong>Inspeção visual externa</strong>
-            <p>Avaliação do tubo (amassados, trincas, marcas de impacto, corrosão), flanges (danos nas faces, furos ovalizados, parafusos quebrados), botas e vedações (ruptura, ressecamento, contaminação).</p>
+            <p>Avaliação do tubo (amassados, trincas, marcas de impacto, corrosão), flanges (danos nas faces, furos ovalizados, parafusos quebrados), vedações (ruptura, ressecamento, contaminação).</p>
           </div>
         </div>
         <div class="step-item">
@@ -4286,6 +4326,25 @@
 	    <p>O parecer define o escopo e custo da reforma.</p>
           </div>
         </div>
+
+           <h2>ANALISE DE FOLGA DO CONJUNTO DESLIZANTE</h2>
+      <div class="video-container">
+        <video controls width="100%">
+         <source src="videos/ANALISE DE FOLGA.mp4" type="video/mp4">
+        </video>
+      </div>
+   <h2>ANALISE DE FOLGA DAS CRUZETAS</h2>
+      <div class="video-container">
+        <video controls width="100%">
+         <source src="videos/ANALISE DE FOLGA DAS CRUZETAS.mp4" type="video/mp4">
+        </video>
+      </div>
+   <h2>DESMONTAGEM</h2>
+      <div class="video-container">
+        <video controls width="100%">
+         <source src="videos/DESMONTAGEM.mp4" type="video/mp4">
+        </video>
+      </div>
       </div>
 
       <div class="sec-label">Critérios de aprovação por componente</div>
@@ -4329,6 +4388,18 @@
             <td class="center">Empenamento / batimento</td>
             <td class="center"><span style="color:var(--amber);font-family:'JetBrains Mono',monospace;font-weight:600">≤ 0,30 mm</span></td>
             <td class="note">Endireitamento ou substituição</td>
+          </tr>
+          <tr>
+            <td>Folga radial</td>
+            <td class="center">Máxima recomendada</td>
+            <td class="center"><span style="color:var(--amber);font-family:'JetBrains Mono',monospace;font-weight:600">≤ 0,075 mm</span></td>
+            <td class="note">Máxima admissível</td>
+          </tr>
+          <tr>
+            <td>Folga axial</td>
+            <td class="center">Máxima recomendada</td>
+            <td class="center"><span style="color:var(--amber);font-family:'JetBrains Mono',monospace;font-weight:600">≤ 0,050 mm</span></td>
+            <td class="note">Máxima admissível</td>
           </tr>
         </tbody>
       </table>
@@ -4650,6 +4721,13 @@
             <p>Escopo de reforma necessário, ações corretivas para eliminar a causa-raiz, alterações de processo ou instalação recomendadas e periodicidade de inspeção sugerida após a reforma.</p>
           </div>
         </div>
+
+          <div class="video-container">
+        <video controls width="100%">
+         <source src="videos/DIMENCIONAMENTO.mp4" type="video/mp4">
+        </video>
+      </div>
+
       </div>
 
       <div class="rule-box green">
@@ -4806,164 +4884,6 @@
           </div>
         </div>
       </div>
-
-      <div class="sec-label">Tipos de manutenção aplicados a cardans</div>
-      <div class="inner-tabs">
-        <div class="inner-tab active" onclick="showInner('plan-preventiva', this)">🔧 Preventiva</div>
-        <div class="inner-tab" onclick="showInner('plan-preditiva', this)">📡 Preditiva</div>
-        <div class="inner-tab" onclick="showInner('plan-corretiva', this)">🚨 Corretiva</div>
-        <div class="inner-tab" onclick="showInner('plan-proativa', this)">🔬 Proativa</div>
-      </div>
-
-      <div class="inner-panel active" id="plan-preventiva">
-        <div class="concept-hero hero-green">
-          <div class="emoji">🔧</div>
-          <div>
-            <h2>Manutenção Preventiva</h2>
-            <p>Intervenções planejadas em intervalos fixos, independentemente do estado do equipamento. Elimina falhas previsíveis e garante lubrificação, inspeção e substituição de componentes de vida determinada.</p>
-          </div>
-        </div>
-        <div class="steps-list">
-          <div class="step-item">
-            <div class="step-num green">●</div>
-            <div class="step-content"><strong>Lubrificação programada das cruzetas</strong><p>Intervalo definido pela condição operacional: semanal em ambientes severos (pó, umidade, choques), mensal em condição normal, trimestral em condição leve. Documentar cada aplicação com data e quantidade.</p></div>
-          </div>
-          <div class="step-item">
-            <div class="step-num green">●</div>
-            <div class="step-content"><strong>Inspeção visual periódica</strong><p>Verificação de botas/vedadores do estriado, vazamentos de graxa, ruídos e vibrações anormais, folga perceptível nas cruzetas e estado externo do tubo e flanges. Registrar em ficha de inspeção.</p></div>
-          </div>
-          <div class="step-item">
-            <div class="step-num green">●</div>
-            <div class="step-content"><strong>Substituição de cruzetas por horas</strong><p>Para aplicações críticas, substituir o kit de cruzetas + copos em intervalos definidos por horas de operação, mesmo sem falha aparente. Evita paradas não programadas em momentos críticos de produção.</p></div>
-          </div>
-          <div class="step-item">
-            <div class="step-num green">●</div>
-            <div class="step-content"><strong>Verificação de torque dos parafusos</strong><p>Parafusos de fixação de flange devem ser retorqueados após as primeiras 50h de operação e a cada revisão programada. Vibração e acomodação de superfícies causam perda de torque ao longo do tempo.</p></div>
-          </div>
-          <div class="step-item">
-            <div class="step-num green">●</div>
-            <div class="step-content"><strong>Verificação de alinhamento</strong><p>Cardans que sofrem movimentações de base, desgaste de mancais ou ajustes de instalação devem ter o alinhamento reconfirmado periodicamente com relógio comparador.</p></div>
-          </div>
-        </div>
-        <div class="rule-box green">
-          <h3>✅ Frequência recomendada — Plano básico RPN</h3>
-          <ol>
-            <li><strong>Diário:</strong> Inspeção auditiva e visual em operação (ruído, vibração, vazamento).</li>
-            <li><strong>Mensal:</strong> Lubrificação das cruzetas e inspeção de botas e vedadores.</li>
-            <li><strong>Semestral:</strong> Inspeção dimensional de folgas, torque dos parafusos e alinhamento.</li>
-            <li><strong>Anual ou por horas:</strong> Desmontagem parcial, inspeção interna e substituição de cruzetas.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="inner-panel" id="plan-preditiva">
-        <div class="concept-hero hero-blue">
-          <div class="emoji">📡</div>
-          <div>
-            <h2>Manutenção Preditiva</h2>
-            <p>Monitoramento contínuo ou periódico do estado real do equipamento para intervir somente quando necessário. Maximiza o intervalo entre manutenções sem abrir mão da confiabilidade.</p>
-          </div>
-        </div>
-        <div class="attention-grid">
-          <div class="att-card red">
-            <span class="att-icon">📳</span>
-            <h3>Análise de Vibração</h3>
-            <p>Principal ferramenta preditiva para cardans. Detecta desbalanceamento (1×), falha de cruzeta por frequências características, desalinhamento e folgas. Analisador de espectro com acelerômetro fixo ou portátil.</p>
-            <span class="att-tag tag-amber">Alta eficiência</span>
-          </div>
-          <div class="att-card red">
-            <span class="att-icon">🌡️</span>
-            <h3>Termografia Infravermelha</h3>
-            <p>Identifica pontos quentes em cruzetas, mancais e flanges. Cruzeta sem lubrificação ou com rolamento danificado aquece antes de falhar. Câmera termográfica em inspeção periódica.</p>
-            <span class="att-tag tag-amber">Preventivo antecipado</span>
-          </div>
-          <div class="att-card red">
-            <span class="att-icon">🔊</span>
-            <h3>Ultrassom Estrutural</h3>
-            <p>Detecta atrito interno em rolamentos de cruzeta e início de desgaste de estrias por emissão acústica de alta frequência. Eficaz em baixas rotações onde a análise de vibração tem menor sensibilidade.</p>
-            <span class="att-tag tag-amber">Baixa rotação</span>
-          </div>
-          <div class="att-card red">
-            <span class="att-icon">🔬</span>
-            <h3>Análise de Graxa (Ferrografia)</h3>
-            <p>Coleta periódica de graxa das cruzetas para análise de partículas metálicas. Detecta desgaste incipiente antes de qualquer sinal externo. Indicado para frotas grandes ou equipamentos altamente críticos.</p>
-            <span class="att-tag tag-amber">Frotas críticas</span>
-          </div>
-        </div>
-        <div class="rule-box blue">
-          <h3>📡 Quando a preditiva compensa?</h3>
-          <p>A preditiva tem custo de implantação. Compensa quando o custo de uma parada não programada supera em muito o custo do monitoramento: realidade em laminadores, moinhos, britadores e linhas de produção contínua.</p>
-        </div>
-      </div>
-
-      <div class="inner-panel" id="plan-corretiva">
-        <div class="concept-hero hero-red">
-          <div class="emoji">🚨</div>
-          <div>
-            <h2>Manutenção Corretiva</h2>
-            <p>Intervenção após a falha. Inevitável em certos cenários, mas deve ser planejada sempre que possível; nunca deve ser a única estratégia para equipamentos críticos.</p>
-          </div>
-        </div>
-        <div class="attention-grid">
-          <div class="att-card red">
-            <span class="att-icon">📋</span>
-            <h3>Corretiva planejada</h3>
-            <p>Quando a falha é detectada com antecedência (via preditiva ou inspeção) e a intervenção é agendada para a próxima parada programada. Combina a eficiência da corretiva com o controle da preventiva.</p>
-            <span class="att-tag tag-amber">Aceitável</span>
-          </div>
-          <div class="att-card red">
-            <span class="att-icon">💥</span>
-            <h3>Corretiva emergencial</h3>
-            <p>Falha inesperada com parada não programada. O custo real inclui perda de produção, hora extra, frete expresso de peças e danos secundários a equipamentos adjacentes. Deve ser minimizada ao máximo.</p>
-            <span class="att-tag tag-amber">Evitar</span>
-          </div>
-          <div class="att-card red">
-            <span class="att-icon">📦</span>
-            <h3>Gestão de estoque para corretiva</h3>
-            <p>Manter kit de cruzetas, copos e vedadores em estoque reduz drasticamente o tempo de parada. Para equipamentos críticos, ter o cardan reserva completo e balanceado é a melhor proteção.</p>
-            <span class="att-tag tag-amber">Estoque estratégico</span>
-          </div>
-          <div class="att-card red">
-            <span class="att-icon">📝</span>
-            <h3>Análise pós-falha obrigatória</h3>
-            <p>Toda corretiva emergencial deve gerar uma análise de causa-raiz. Sem isso, o problema se repete. A perícia analítica RPN transforma a falha em aprendizado e em plano de ação concreto.</p>
-            <span class="att-tag tag-amber">Melhoria contínua</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="inner-panel" id="plan-proativa">
-        <div class="concept-hero hero-amber">
-          <div class="emoji">🔬</div>
-          <div>
-            <h2>Manutenção Proativa</h2>
-            <p>Elimina as causas-raiz de falha antes que se manifestem. Vai além de substituir peças: ataca as condições que geram desgaste prematuro: desalinhamento, sobrecargas, lubrificação inadequada e erros de especificação.</p>
-          </div>
-        </div>
-        <div class="steps-list">
-          <div class="step-item">
-            <div class="step-num amber">●</div>
-            <div class="step-content"><strong>Redimensionamento para a carga real</strong><p>Muitos cardans foram especificados anos atrás para uma carga de projeto que mudou. Produção aumentou, velocidades foram alteradas, partidas ficaram mais frequentes. Revisar o dimensionamento elimina falhas recorrentes por fadiga.</p></div>
-          </div>
-          <div class="step-item">
-            <div class="step-num amber">●</div>
-            <div class="step-content"><strong>Correção do ângulo de operação</strong><p>Cardans trabalhando acima de 6–8° têm vida drasticamente reduzida. Ajustes de alinhamento de bases, calçamento de mancais ou reposicionamento de equipamentos podem reduzir o ângulo e multiplicar a vida útil.</p></div>
-          </div>
-          <div class="step-item">
-            <div class="step-num amber">●</div>
-            <div class="step-content"><strong>Eliminação de picos de partida</strong><p>Instalação de soft-starter, inversor de frequência ou acoplamento elástico antes do cardan elimina o pico de torque de partida, principal causa de falha por sobrecarga em acionamentos diretos.</p></div>
-          </div>
-          <div class="step-item">
-            <div class="step-num amber">●</div>
-            <div class="step-content"><strong>Melhoria das condições de lubrificação</strong><p>Troca de graxa para formulação adequada à temperatura real, instalação de lubrificação automática em cardans de difícil acesso e melhoria da vedação contra contaminação ambiental.</p></div>
-          </div>
-        </div>
-        <div class="rule-box red">
-          <h3>⚙️ Manutenção proativa é a mais rentável</h3>
-          <p>Cada real investido em eliminar a causa-raiz retorna em meses de vida útil adicional, menos paradas e menos intervenções. A RPN Brasil apoia esse processo com análise técnica em campo e recomendações de engenharia aplicada.</p>
-        </div>
-      </div>
-
     </div><!-- /plan-tab-estrategia -->
 
     <!-- ABA 2: TREINAMENTOS -->
